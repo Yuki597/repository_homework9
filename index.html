@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Design and Layout — Ostap Ivanenko</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body class="page">
+    <header class="site-header">
+      <div class="container site-header__inner">
+        <nav class="nav" aria-label="Primary navigation">
+          <ul class="nav__list">
+            <li class="nav__item">
+              <a class="nav__link nav__link--active" href="#top">Home</a>
+            </li>
+            <li class="nav__item">
+              <a class="nav__link" href="#about">About</a>
+            </li>
+            <li class="nav__item">
+              <a class="nav__link" href="#stats">Works</a>
+            </li>
+            <li class="nav__item">
+              <a class="nav__link" href="#process">Process</a>
+            </li>
+            <li class="nav__item">
+              <a class="nav__link" href="#footer">Contacts</a>
+            </li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main class="main" id="top">
+      <!-- Hero Section -->
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="container hero__inner">
+          <h1 class="hero__title" id="hero-title">Design and Layout</h1>
+          <p class="hero__text">
+            Lorem Ipsum is a placeholder text commonly used in printing and web
+            design. Lorem Ipsum has been the standard dummy text for Latin
+            scripts since the 16th century.
+          </p>
+          <a class="btn btn--primary hero__action" href="#footer"
+            >Write to me</a
+          >
+        </div>
+      </section>
+
+      <!-- About Section -->
+      <section class="about" id="about" aria-labelledby="about-title">
+        <div class="container about__inner">
+          <h2 class="section-heading about__heading" id="about-title">
+            About Me
+          </h2>
+          <p class="about__text">
+            Lorem Ipsum is a placeholder text commonly used in printing and web
+            design. Lorem Ipsum has been the standard dummy text for Latin
+            scripts since the 16th century.
+          </p>
+        </div>
+      </section>
+
+      <!-- Stats Strip (CSS Grid) -->
+      <!-- Stats Strip (CSS Grid) -->
+      <section class="stats" id="stats" aria-label="Project statistics">
+        <div class="container">
+          <ul class="stats__grid">
+            <li class="stat-card">
+              <img
+                class="stat-card__img"
+                src="numbers__item.png"
+                alt="40+ projects"
+              />
+            </li>
+            <li class="stat-card">
+              <img
+                class="stat-card__img"
+                src="numbers__item.png"
+                alt="40+ projects"
+              />
+            </li>
+            <li class="stat-card">
+              <img
+                class="stat-card__img"
+                src="numbers__item.png"
+                alt="40+ projects"
+              />
+            </li>
+            <li class="stat-card">
+              <img
+                class="stat-card__img"
+                src="numbers__item.png"
+                alt="40+ projects"
+              />
+            </li>
+            <li class="stat-card">
+              <img
+                class="stat-card__img"
+                src="numbers__item.png"
+                alt="40+ projects"
+              />
+            </li>
+            <li class="stat-card">
+              <img
+                class="stat-card__img"
+                src="numbers__item.png"
+                alt="40+ projects"
+              />
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- Process / Video Section -->
+      <section class="process" id="process" aria-labelledby="process-title">
+        <div class="container process__inner">
+          <h2 class="section-heading process__heading" id="process-title">
+            How I Work
+          </h2>
+          <p class="process__text">
+            Lorem Ipsum is a placeholder text commonly used in printing and web
+            design. Lorem Ipsum has been the standard dummy text for Latin
+            scripts since the 16th century.
+          </p>
+
+          <div class="video-box">
+            <img
+              class="video-box__poster"
+              src="Rectangle 5.jpg"
+              alt="Code editor screen showing workflow"
+            />
+            <button
+              class="video-box__play"
+              type="button"
+              aria-label="Play video preview"
+            >
+              <svg
+                class="video-box__play-icon"
+                width="24"
+                height="28"
+                viewBox="37 31 32 38"
+                fill="none"
+                xmlns="http://www.w3.org/2000/svg"
+                aria-hidden="true"
+              >
+                <path
+                  class="video-box__play-triangle"
+                  d="M67.2812 52.6504L42.2812 68.2754C41.7754 68.5912 41.2002 68.75 40.625 68.75C40.1039 68.75 39.582 68.6203 39.1098 68.3578C38.1164 67.807 37.5 66.7617 37.5 65.625V34.375C37.5 33.2383 38.1164 32.193 39.1098 31.6422C40.1031 31.0883 41.3178 31.1219 42.2812 31.7246L67.2812 47.3496C68.1945 47.9219 68.75 48.9229 68.75 50C68.75 51.0771 68.1945 52.0783 67.2812 52.6504Z"
+                />
+              </svg>
+            </button>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer" id="footer">
+      <div class="container site-footer__inner">
+        <h3 class="site-footer__author">Ostap Ivanenko</h3>
+        <p class="site-footer__copy">© 2018. All rights reserved.</p>
+      </div>
+    </footer>
+  </body>
+</html>
