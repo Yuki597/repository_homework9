@@ -307,7 +307,19 @@
   opacity: 0.85;
 }
 
-/* Responsive adjustments */
+@media (max-width: 480px) {
+  .stats__grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 30px 10px;
+    justify-items: center;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+}
+
+/* Responsive adjustments (480px)*/
 @media (max-width: 768px) {
   .container {
     padding-inline: 30px;
@@ -320,13 +332,8 @@
   }
 
   .nav__list {
-    display: flex;
-    flex-wrap: wrap;
     justify-content: center;
     gap: 20px 50px;
-    margin: 0;
-    padding: 0;
-    list-style: none;
   }
 
   .hero {
@@ -345,22 +352,18 @@
   }
 
   .stats {
-    padding-top: 60px;
-    padding-bottom: 60px;
+    padding-top: 50px;
+    padding-bottom: 50px;
   }
 
   .stat-card__img {
     display: block;
-    max-width: 90%;
-    height: 40px;
+    max-width: 100%;
+    height: 30px;
   }
 
   .stats__grid {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(141px, 1fr));
-    gap: 30px 10px;
-    margin: 0;
-    padding: 0;
-    list-style: none;
+    grid-template-columns: repeat(3, minmax(0, 1fr)); /* 3 в ряд на планшеті */
+    gap: 32px 40px;
   }
 }
